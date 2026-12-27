@@ -8,7 +8,7 @@ Tools
 3. NumPy
 4. Matplotlib
 5. Seaborn
-Project Work
+# Project Work
 - Data exploration and preparation
 - Exploratory data visualization
 - Regression model development and comparison
